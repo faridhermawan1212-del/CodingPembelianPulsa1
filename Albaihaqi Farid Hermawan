@@ -1,0 +1,52 @@
+import java.util.Scanner;
+
+public class PulsaTelkomsel {
+
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+
+        String nomorHp;
+        int pilihanPulsa = 0;
+        int hargaPulsa = 0;
+        int totalBayar;
+        boolean valid = false;
+
+        System.out.println("PROGRAM ISI PULSA TELKOMSEL");
+
+        System.out.print("Masukkan nomor HP: ");
+        nomorHp = input.next();
+
+        // perulangan while untuk validasi pilihan
+        while (!valid) {
+            System.out.println("\nNominal Pulsa:");
+            System.out.println("1. 10.000");
+            System.out.println("2. 20.000");
+            System.out.println("3. 50.000");
+            System.out.print("Pilih: ");
+            pilihanPulsa = input.nextInt();
+
+            if (pilihanPulsa == 1) {
+                hargaPulsa = 10000;
+                valid = true;
+            } else if (pilihanPulsa == 2) {
+                hargaPulsa = 20000;
+                valid = true;
+            } else if (pilihanPulsa == 3) {
+                hargaPulsa = 50000;
+                valid = true;
+            } else {
+                System.out.println("Pilihan salah, silakan ulangi.");
+            }
+        }
+
+        totalBayar = hargaPulsa + 2000;
+
+        System.out.println("\nPulsa berhasil diisi");
+        System.out.println("Nomor HP   : " + nomorHp);
+        System.out.println("Total bayar: Rp " + totalBayar);
+
+        System.out.println("\nProgram selesai.");
+        input.close();
+    }
+}
