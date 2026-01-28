@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class PulsaTelkomsel {
+public class PembelianPulsa {
 
     public static void main(String[] args) {
 
